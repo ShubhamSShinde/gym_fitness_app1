@@ -1,0 +1,6 @@
+{
+  "name": "ApexFit",
+  "description": "Premium Workout Tracker with routines, statistics, goals, and measurements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

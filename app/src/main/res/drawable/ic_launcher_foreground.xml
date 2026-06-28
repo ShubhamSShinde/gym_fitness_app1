@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- The Barbell Bar -->
+    <path
+        android:pathData="M20,54h68"
+        android:strokeWidth="5"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="20"
+                android:startY="54"
+                android:endX="88"
+                android:endY="54"
+                android:type="linear">
+                <item android:color="#818CF8" android:offset="0.0"/>
+                <item android:color="#22D3EE" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left Large Weight Plate -->
+    <path
+        android:pathData="M26,38 C26,35.8 27.8,34 30,34 L32,34 C34.2,34 36,35.8 36,38 L36,70 C36,72.2 34.2,74 32,74 L30,74 C27.8,74 26,72.2 26,70 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="26"
+                android:startY="54"
+                android:endX="36"
+                android:endY="54"
+                android:type="linear">
+                <item android:color="#6366F1" android:offset="0.0"/>
+                <item android:color="#4F46E5" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left Small Weight Plate -->
+    <path
+        android:pathData="M38,42 C38,40.3 39.3,39 41,39 L42,39 C43.7,39 45,40.3 45,42 L45,66 C45,67.7 43.7,69 42,69 L41,69 C39.3,69 38,67.7 38,66 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="38"
+                android:startY="54"
+                android:endX="45"
+                android:endY="54"
+                android:type="linear">
+                <item android:color="#4F46E5" android:offset="0.0"/>
+                <item android:color="#06B6D4" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right Small Weight Plate -->
+    <path
+        android:pathData="M63,42 C63,40.3 64.3,39 66,39 L67,39 C68.7,39 70,40.3 70,42 L70,66 C70,67.7 68.7,69 67,69 L66,69 C64.3,69 63,67.7 63,66 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="63"
+                android:startY="54"
+                android:endX="70"
+                android:endY="54"
+                android:type="linear">
+                <item android:color="#06B6D4" android:offset="0.0"/>
+                <item android:color="#0891B2" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right Large Weight Plate -->
+    <path
+        android:pathData="M72,38 C72,35.8 73.8,34 76,34 L78,34 C80.2,34 82,35.8 82,38 L82,70 C82,72.2 80.2,74 78,74 L76,74 C73.8,74 72,72.2 72,70 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="72"
+                android:startY="54"
+                android:endX="82"
+                android:endY="54"
+                android:type="linear">
+                <item android:color="#0891B2" android:offset="0.0"/>
+                <item android:color="#00D8F6" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left End Collar -->
+    <path
+        android:pathData="M20,51 C20,49.9 20.9,49 22,49 L23,49 C24.1,49 25,49.9 25,51 L25,57 C25,58.1 24.1,59 23,59 L22,59 C20.9,59 20,58.1 20,57 Z"
+        android:fillColor="#818CF8" />
+
+    <!-- Right End Collar -->
+    <path
+        android:pathData="M83,51 C83,49.9 83.9,49 85,49 L86,49 C87.1,49 88,49.9 88,51 L88,57 C88,58.1 87.1,59 86,59 L85,59 C83.9,59 83,58.1 83,57 Z"
+        android:fillColor="#00D8F6" />
+
+    <!-- Sleek Highlights on plates for premium 3D Glass feel -->
+    <path
+        android:pathData="M28,36 L30,36 C31,36 32,37 32,38 L32,70 C32,71 31,72 30,72 L28,72"
+        android:strokeWidth="1"
+        android:strokeColor="#40FFFFFF" />
+    <path
+        android:pathData="M74,36 L76,36 C77,36 78,37 78,38 L78,70 C78,71 77,72 76,72 L74,72"
+        android:strokeWidth="1"
+        android:strokeColor="#40FFFFFF" />
+</vector>
